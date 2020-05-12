@@ -4,24 +4,24 @@ The lab 2 app name is Save Food and reduce hunger. The main purpose of this appl
 
 The app contains two main module.
 
-1) Donor for making charity
-2) Needy Person to get charity
+## 1) Donor for making charity
+## 2) Needy Person to get charity
 
 The Application contains following screens.
 
-1) Splash Screen
-2) Login Screen
-3) Signup Screen
-4) Donation Screen
-5) Charity Screen
+# 1) Splash Screen
+# 2) Login Screen
+# 3) Signup Screen
+# 4) Donation Screen
+# 5) Charity Screen
 
-1) Splash Screen
+# 1) Splash Screen
 
 The application is started with the splash screen where we have logo and text for the activity.we try to check for the user that a user is already logged in user or not.if it is already logged in user then we display his home activity otherwise we display the login activity.
 
 ![SplashActivity](https://user-images.githubusercontent.com/22380342/81634824-272c3500-9429-11ea-9f4e-fed6288ecca4.JPG)
 
-2) LoginActivity
+# 2) LoginActivity
 
 Same like other login activities this activity is used to log in the user to his account. we are checking for the credentials and if the credentails are not provided by the user we display error message. once the credentials are provided we check whether its a verified user. A verified user is one who has verified his email address upon signup
 so, it its a verified user we display his interest of activities.
@@ -29,40 +29,40 @@ so, it its a verified user we display his interest of activities.
 ![LoginActivity](https://user-images.githubusercontent.com/22380342/81634822-26939e80-9429-11ea-86f1-b10e6b6d4783.JPG)
 
 
-3) SignUpActivity
+# 3) SignUpActivity
 
 The signup activity is used to signup the user. It takes the information from the user and if the information provided is valid we create account for the user and send him verification link to his email address
 
 ![RegisterActivity](https://user-images.githubusercontent.com/22380342/81635521-d4537d00-942a-11ea-8625-d55d65d9f426.JPG)
 
-PasswordResetActivity
+# 4) PasswordResetActivity
 
 The password reset activity will be invoked if the user has forgot his password and wish to recover his account.
 
 ![PasswordReset](https://user-images.githubusercontent.com/22380342/81634823-26939e80-9429-11ea-868d-73062897ef73.JPG)
 
-DonationActivity
+# 5) DonationActivity
 
 The donation acitivity is used to provide the information about the donation. the donation include donor location,phone,address,email, food items etc. once user donate these donation will be displayed in the charity activity
 
 ![DonatinsHome](https://user-images.githubusercontent.com/22380342/81634819-25627180-9429-11ea-9869-175babf7b0ef.JPG)
 
-CharityActivity
+# 6) CharityActivity
 
 The charity activity displays the list of donations that has been made so far. we have shown horizontal recyclerview where there is a picture of donation and the name of the donor in the recyclerview. when user click on the image get button with image is displayed under the recyclerview. when user click on the get button the donation details activity is opened
 
 ![CharityActivity](https://user-images.githubusercontent.com/22380342/81634818-25627180-9429-11ea-8c4d-046c42850b2a.JPG)
 
-DonationDetailsActivity
+# 7) DonationDetailsActivity
 
 The donationDetailsActivity shows complete information about the donation the user can see the location of the donor, he can contact donor using email, message and directly call to his cellphone.
 
-We have used navigation drawer in the application to make app more presentable.
+### We have used navigation drawer in the application to make app more presentable.
 
 ![DrawerHeader](https://user-images.githubusercontent.com/22380342/81634820-25fb0800-9429-11ea-92b4-21fdb02bf126.JPG)
 
 
-Code Screenshots:
+# Code Screenshots:
 
 
 ![9](https://user-images.githubusercontent.com/22380342/81634792-1da2cd00-9429-11ea-86af-207aa7bcdcf1.JPG)
